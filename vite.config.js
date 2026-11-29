@@ -18,6 +18,7 @@ export default defineConfig({
         geotiff: resolve(__dirname, 'exercises/geotiff/index.html'),
         vectorTiles: resolve(__dirname, 'exercises/vector-tiles/index.html'),
         webgl: resolve(__dirname, 'exercises/webgl/index.html'),
+        webglTiles: resolve(__dirname, 'exercises/webgl-tiles/index.html'),
       },
     },
     sourcemap: true,

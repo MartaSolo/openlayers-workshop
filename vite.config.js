@@ -17,6 +17,7 @@ export default defineConfig({
         mobile: resolve(__dirname, 'exercises/mobile/index.html'),
         geotiff: resolve(__dirname, 'exercises/geotiff/index.html'),
         vectorTiles: resolve(__dirname, 'exercises/vector-tiles/index.html'),
+        webgl: resolve(__dirname, 'exercises/webgl/index.html'),
       },
     },
     sourcemap: true,

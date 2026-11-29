@@ -16,6 +16,7 @@ export default defineConfig({
         vectorData: resolve(__dirname, 'exercises/vector-data/index.html'),
         mobile: resolve(__dirname, 'exercises/mobile/index.html'),
         geotiff: resolve(__dirname, 'exercises/geotiff/index.html'),
+        vectorTiles: resolve(__dirname, 'exercises/vector-tiles/index.html'),
       },
     },
     sourcemap: true,
